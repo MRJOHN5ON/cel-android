@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./media/icon/app_icon.png" alt="Cel app icon" width="120" />
+</p>
+
 <h1 align="center">Cel</h1>
 
 <p align="center">
@@ -10,7 +14,8 @@
   ·
   <img src="https://img.shields.io/badge/Android-8.0%2B-green?style=flat-square" alt="Android 8.0+" />
   <img src="https://img.shields.io/badge/Kotlin-Compose-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin Compose" />
-  <img src="https://img.shields.io/badge/ONNX%20Runtime-on--device-blue?style=flat-square" alt="ONNX Runtime" />
+  <img src="https://img.shields.io/badge/powered%20by-rembg-7C3AED?style=flat-square" alt="rembg" />
+  <img src="https://img.shields.io/badge/privacy-local--only-28D7FF?style=flat-square" alt="Local only" />
   <img src="https://img.shields.io/badge/License-MIT-lightgrey?style=flat-square" alt="MIT" />
 </p>
 
@@ -24,11 +29,25 @@ Named after the animation **cel** — a transparent layer with your subject on i
 
 **Also on macOS:** [Cel for Mac](https://github.com/MRJOHN5ON/cel) — same idea, built for desktop.
 
-**Latest release:** v1.5.3 — attach `output/Cel-1.5.3-release.apk` to a GitHub Release tagged `v1.5.3`, or build the APK yourself below.
+**Latest release:** [v1.5.3](https://github.com/MRJOHN5ON/cel-android/releases/tag/v1.5.3) — download the APK from Releases, or build it yourself below.
+
+## Examples
+
+<p align="center">
+  <img src="./media/screenshots/home.png" alt="Choose a photo" width="280" />
+  &nbsp;&nbsp;
+  <img src="./media/screenshots/setup.png" alt="Processing options — model and edge settings" width="280" />
+</p>
+
+<p align="center">
+  <img src="./media/screenshots/compare.png" alt="Before and after — compare slider in Cel" width="560" />
+</p>
+
+<p align="center"><sub>Compare view · BiRefNet Lite · on-device</sub></p>
 
 ## Quick start (sideload)
 
-1. Download **Cel-1.5.3-release.apk** from [Releases](../../releases) (or run `./gradlew assembleRelease`)
+1. Download **Cel-1.5.3-release.apk** from [Releases](https://github.com/MRJOHN5ON/cel-android/releases/tag/v1.5.3)
 2. Open the APK on your phone and allow **Install unknown apps** when prompted
 3. On first launch, download models over Wi‑Fi (~570 MB for all three)
 
@@ -92,6 +111,7 @@ Porting notes: [docs/REFERENCE.md](docs/REFERENCE.md)
 │   ├── data/            # Model cache, settings, downloads
 │   ├── domain/          # Use cases
 │   └── processing/      # Foreground service for long jobs
+├── media/               # README icon & screenshots
 ├── docs/REFERENCE.md
 └── output/              # Release APK (gitignored — ship via Releases)
 ```
