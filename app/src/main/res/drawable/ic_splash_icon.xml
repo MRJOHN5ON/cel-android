@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Single-layer splash icon (Android 12+ requires a simple vector, not stroked LogoMark). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,24c16.5,0 30,13.5 30,30s-13.5,30 -30,30 -30,-13.5 -30,-30 13.5,-30 30,-30zM44,46a6,6 0,1 0,12 0a6,6 0,1 0,-12 0zM40,66c3.5,-8 8.5,-12 14,-12s10.5,4 14,12z" />
+</vector>

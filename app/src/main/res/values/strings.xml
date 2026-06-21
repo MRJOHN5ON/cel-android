@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cel</string>
+    <string name="notification_channel_processing">Background removal</string>
+    <string name="notification_channel_processing_desc">Shows progress while Cel removes a background.</string>
+    <string name="notification_channel_complete">Results</string>
+    <string name="notification_channel_complete_desc">Alerts when background removal finishes.</string>
+    <string name="notification_processing_title">Removing background…</string>
+    <string name="notification_complete_title">Background removed</string>
+    <string name="notification_complete_body">Tap to view your result · %1$s</string>
+</resources>
